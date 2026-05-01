@@ -1,0 +1,13 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Launch App",
+            "request": "launch",
+            "mainClass": "App",
+            "projectName": "JDBC_EXAMPLE", // Replace with your actual project name
+            "vmArgs": "-cp bin:lib/*" // Add the classpath here
+        }
+    ]
+}
